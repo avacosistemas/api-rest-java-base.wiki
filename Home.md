@@ -1,6 +1,6 @@
 # Instalación
 
-## API Java REST (carpeta api-rest)
+## API Java REST
 
 ### Software Necesario
 - apache-maven-3.5.4
