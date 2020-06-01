@@ -1,16 +1,26 @@
 # Arquitectura
 
-![](http://www.avaco.com.ar/documentacion/arquitectura-overview.png)
+![arquitectura-overview](https://user-images.githubusercontent.com/57450529/83411754-3e8a8c80-a3ef-11ea-82be-c62e1b16106f.png)
 
-WS-REST: Proyecto Java que contendrá los puntos de entrada para las consultas REST
-RestController: Clase que contiene los metódoso de los EndPoints
-EPService: Clase que realiza la conversion de DTO a Entity y viceversa. Puede contener validaciones de formato.
-DTO: Clases planas para interfacear con la vista y el EPService.
+## Proyecto WS-REST 
+Proyecto Java que contendrá los puntos de entrada para las consultas REST
 
-DOMAIN: Proyecto Java que contendrá el negocio de la aplicación que consumirá WS-REST
-Service: Clase que contiene el negocio de la entidad. Contiene validaciones de negocio.
-Repository: Clase que contiene los acceso a la base de datos.
-Entity: Clase que representa una entidad mapeada a la base de datos.
+**RestController:** Clase que contiene los metódoso de los EndPoints
+
+**EPService:** Clase que realiza la conversion de DTO a Entity y viceversa. Puede contener validaciones de formato.
+
+**DTO:** Clases planas para interfacear con la vista y el EPService.
+
+## Proyecto DOMAIN
+Proyecto Java que contendrá el negocio de la aplicación que consumirá WS-REST
+
+**Service:** Clase que contiene el negocio de la entidad. Contiene validaciones de negocio.
+
+**Repository:** Clase que contiene los acceso a la base de datos.
+
+**Entity:** Clase que representa una entidad mapeada a la base de datos.
+
+## Clases
 
 RestController: puede extender de 3 clases Abstractas
 AbsctractRestController.java (Deprecada)
