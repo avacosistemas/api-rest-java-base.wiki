@@ -1,6 +1,6 @@
 # Arquitectura
 
-![](https://www.avaco.com.ar/documentacion/arquitectura-overview.png)
+![](http://www.avaco.com.ar/documentacion/arquitectura-overview.png)
 
 WS-REST: Proyecto Java que contendrá los puntos de entrada para las consultas REST
 RestController: Clase que contiene los metódoso de los EndPoints
