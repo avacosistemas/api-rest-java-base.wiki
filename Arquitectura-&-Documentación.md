@@ -20,26 +20,37 @@ Proyecto Java que contendrá el negocio de la aplicación que consumirá WS-REST
 
 **Entity:** Clase que representa una entidad mapeada a la base de datos.
 
-## Clases
+## Clases Proyecto WS-REST
 
-RestController: puede extender de 3 clases Abstractas
-AbsctractRestController.java (Deprecada)
-AbstractDTORestController.java
-AbstractRestBaseController.java
+### RestController
 
-EPService: compuesta por una interfaz y su implementado.
+Puede extender de 3 clases Abstractas:
+
+* AbsctractRestController.java (Deprecada)
+* AbstractDTORestController.java
+* AbstractRestBaseController.java
+
+### EPService
+Compuesta por una interfaz y su implementado.
 La interfaz debe extender de CRUDEPService
-El implementado debe extender de CRUDEPBaseService e implementar la interfaz anterior
+El implementado debe extender de CRUDEPBaseService e implementar la interfaz anterior.
 
-DTO: debe ser lo más sencilla y «plana» posible. Debe extender de DTOEntity
+### DTO
+Debe ser lo más sencilla y «plana» posible. Debe extender de DTOEntity
 
-Service: compuesta por una interfaz y su implementado.
+## Clases Proyecto DOMAIN
+
+### Service: 
+Compuesta por una interfaz y su implementado.
 La interfaz debe extender de NJService
 El implementado debe extender de NJBaseService e implementar la interfaz anterior.
 
-Repository: compuesta por dos interfaces y un implementado (esta es la mas vueltera)
-La interfaz [Entidad]RepositoryCustom contiene los métodos a implementar en el implementado
-La interfaz [Entidad]Repository extiende de NJRepository y [Entidad]RepositoryCustom.  Contiene los métodos para delegar la implementación a SpringData en base al nombre del método.
-[Entidad]RepositoryImpl: extiende de NJBaseRepository e implementa [Entidad]RepositoryCustom
+### Repository
+Compuesta por dos interfaces y un implementado (esta es la mas vueltera)
 
-Entity: Entidad de dominio mapeada con annotations de hibernate. Deben extender de ar.com.avaco.arc.core.domain.Entity
+* La interfaz [Entidad]RepositoryCustom contiene los métodos a implementar en el implementado
+* La interfaz [Entidad]Repository extiende de NJRepository y [Entidad]RepositoryCustom.  Contiene los métodos para delegar la implementación a SpringData en base al nombre del método.
+* [Entidad]RepositoryImpl: extiende de NJBaseRepository e implementa [Entidad]RepositoryCustom
+
+### Entity
+Entidad de dominio mapeada con annotations de hibernate. Deben extender de ar.com.avaco.arc.core.domain.Entity
