@@ -38,7 +38,7 @@
 En el caso de tener que cambiar el puerto del 8080 puerto default, dentro del server.xml, hay que cambiar también el puerto en los archivos _connection-admin.properites_ y _connection-cliente.properties_.
 Suponiendo que el mismo fué cambiado por el 8090 las siguientes lineas deberían quedar modificadas de la siguiente manera:
 
-_**connection-admin.properites **_
+_**connection-admin.properites**_
 
 security.endpoint=http://localhost:8090/ws-rest-authentication/user/
 
