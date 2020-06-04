@@ -35,15 +35,16 @@
 ![image](https://user-images.githubusercontent.com/57450529/83550411-30b33500-a4dd-11ea-9c17-d0a589b651a1.png)
 
 ### IMPORTANTE! 
-En el caso de tener que cambiar el puerto 8080 puerto default dentro del server.xml, hay que cambiar también el puerto en los archivos  connection-admin.properites y connection-cliente.properties Suponiendo que se fué cambiado por el 8090 las siguientes lineas deberían quedar modificadas de la siguiente manera:
+En el caso de tener que cambiar el puerto del 8080 puerto default, dentro del server.xml, hay que cambiar también el puerto en los archivos _connection-admin.properites_ y _connection-cliente.properties_.
+Suponiendo que el mismo fué cambiado por el 8090 las siguientes lineas deberían quedar modificadas de la siguiente manera:
 
-connection-admin.properites 
+_**connection-admin.properites **_
 
-security.endpoint=http://localhost:8090/ws-rest-authentication/user/
+security.endpoint=http://localhost:**8090**/ws-rest-authentication/user/
 
-connection-cliente.properties
+_**connection-cliente.properties**_
 
-security.endpoint=http://localhost:8090/ws-rest-authentication-cliente/cliente
+security.endpoint=http://localhost:**8090**/ws-rest-authentication-cliente/cliente
 
 Caso contrario, la aplicación va a levantar el auth service va a devolver el token, pero al momento de usar el token según indica el paso 8, el resultado va a ser 401. 
 
