@@ -40,11 +40,11 @@ Suponiendo que el mismo fué cambiado por el 8090 las siguientes lineas debería
 
 _**connection-admin.properites **_
 
-security.endpoint=http://localhost:**8090**/ws-rest-authentication/user/
+security.endpoint=http://localhost:8090/ws-rest-authentication/user/
 
 _**connection-cliente.properties**_
 
-security.endpoint=http://localhost:**8090**/ws-rest-authentication-cliente/cliente
+security.endpoint=http://localhost:8090/ws-rest-authentication-cliente/cliente
 
 Caso contrario, la aplicación va a levantar el auth service va a devolver el token, pero al momento de usar el token según indica el paso 8, el resultado va a ser 401. 
 
